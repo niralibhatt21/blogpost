@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Montserrat:wght@400;500;600&display=swap');
+
+.login-main {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+    transition: all 0.3s ease;
+}
+
+/* Instagram Theme Backgrounds */
+.login-light { background-color: #fafafa; }
+.login-dark { background-color: #000000; }
+
+.left {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-light .left { background-color: #ffffff; }
+.login-dark .left { background-color: #121212; }
+
+.img {
+    width: 80%;
+    max-width: 450px;
+    border-radius: 8px;
+}
+
+.right-section {
+    width: 50%; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.login-form {
+    width: 380px;
+    max-width: 100%;
+    padding: 40px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.login-light .login-form {
+    background: white;
+    border: 1px solid #dbdbdb;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.login-dark .login-form {
+    background: #000000;
+    border: 1px solid #262626;
+}
+
+.login-form h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    margin-bottom: 5px;
+}
+
+.login-light h1 { color: #262626; }
+.login-dark h1 { color: #ffffff; }
+
+.login-form p {
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.login-light p { color: #8e8e8e; }
+.login-dark p { color: #a8a8a8; }
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 4px;
+    outline: none;
+    font-family: 'Montserrat', sans-serif;
+    transition: 0.3s;
+    box-sizing: border-box;
+}
+
+.login-light input, .login-light select {
+    background-color: #fafafa;
+    border: 1px solid #dbdbdb;
+    color: #262626;
+}
+
+.login-dark input, .login-dark select {
+    background-color: #121212;
+    border: 1px solid #262626;
+    color: #ffffff;
+}
+
+/* Instagram Style Buttons */
+.btn {
+    width: 100%;
+    padding: 12px;
+    border-radius: 4px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-family: 'Montserrat', sans-serif;
+    transition: 0.2s;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+.btn-otp {
+    background-color: #efefef;
+    color: #262626;
+}
+
+.login-dark .btn-otp {
+    background-color: #363636;
+    color: #ffffff;
+}
+
+.btn-login {
+    background-color: #0095f6; /* Insta Blue */
+    color: white;
+}
+
+.btn:hover:not(:disabled) {
+    opacity: 0.8;
+}
+
+.btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.error {
+    color: #ed4956;
+    font-size: 12px;
+    margin-top: -10px;
+    margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+    .login-main { flex-direction: column; }
+    .left, .right-section { width: 100%; }
+    .left { padding: 40px 0; }
+}

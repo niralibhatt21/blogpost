@@ -1,0 +1,18 @@
+{
+    "postData":[
+        {
+            "id": "1",
+            "title": "test",
+            "body":"test",
+            "image":"https://picsum.photos/seed/19/300/200"
+        }
+    ],
+    "Users":[
+        {
+        "mobileNum":"8",
+        "role":"role 1",
+        "otp":"6",
+        "createdat":"1770635585",
+        "id":"1"}
+    ]
+}

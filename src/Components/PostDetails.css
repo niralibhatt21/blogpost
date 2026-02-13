@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap');
+
+.pagination-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0 60px;
+    width: 100%;
+    transition: all 0.3s ease;
+}
+
+.pagination-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.pagination-light {
+    background-color: #fafafa;
+}
+
+.pagination-dark {
+    background-color: #000000;
+}
+
+.pagination-select {
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-family: 'Montserrat', sans-serif;
+    cursor: pointer;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.pagination-light .pagination-select {
+    background-color: #ffffff;
+    border: 1px solid #dbdbdb;
+    color: #262626;
+}
+
+.pagination-dark .pagination-select {
+    background-color: #121212;
+    border: 1px solid #262626;
+    color: #ffffff;
+}
+
+.pagination-info {
+    font-size: 14px;
+    font-weight: 500;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.pagination-light .pagination-info { color: #262626; }
+.pagination-dark .pagination-info { color: #ffffff; }
+
+.pagination-btn {
+    padding: 10px 25px;
+    border-radius: 4px;
+    border: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: 'Montserrat', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    min-width: 100px;
+}
+
+.btn-prev {
+    background-color: #dbdbdb; 
+    color: #262626;
+}
+
+.pagination-dark .btn-prev {
+    background-color: #efefef !important; 
+    color: #000000 !important;
+}
+
+.btn-next {
+    background-color: #0095f6;
+    color: #ffffff;
+}
+
+.pagination-btn:hover:not(:disabled) {
+    opacity: 0.85;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.pagination-btn:disabled {
+    background-color: #efefef;
+    color: #8e8e8e;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+    opacity: 0.4;
+}
+
+.pagination-dark .pagination-btn:disabled {
+    background-color: #1c1c1c;
+    color: #555555;
+}

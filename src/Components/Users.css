@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Montserrat:wght@400;500;600&display=swap');
+
+.users-page {
+  min-height: 100vh;
+  padding: 110px 40px 40px 40px;
+  transition: all 0.3s ease;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Instagram Theme Backgrounds */
+.users-light {
+  background-color: #fafafa;
+  color: #262626;
+}
+
+.users-dark {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.title {
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+.users-light .title { color: #262626; }
+.users-dark .title { color: #ffffff; }
+
+/* Table Container Styling */
+.table-container {
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.users-light .table-container {
+  background: #ffffff;
+  border: 1px solid #dbdbdb;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.users-dark .table-container {
+  background: #121212;
+  border: 1px solid #262626;
+}
+
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Table Header */
+.user-table th {
+  text-align: left;
+  padding: 18px 24px;
+  font-size: 15px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.users-light .user-table th {
+  background-color: #f8f9fb;
+  border-bottom: 2px solid #edf0f2;
+  color: #8e8e8e;
+}
+
+.users-dark .user-table th {
+  background-color: #1c1c1c;
+  border-bottom: 2px solid #262626;
+  color: #a8a8a8;
+}
+
+/* Table Data */
+.user-table td {
+  padding: 18px 24px;
+  font-size: 15px;
+}
+
+.users-light .user-table td {
+  border-bottom: 1px solid #f0f2f5;
+  color: #262626;
+}
+
+.users-dark .user-table td {
+  border-bottom: 1px solid #262626;
+  color: #efefef;
+}
+
+.user-table tr:hover {
+  transition: background-color 0.2s ease;
+}
+
+.users-light .user-table tr:hover { background-color: #f8faff; }
+.users-dark .user-table tr:hover { background-color: #1a1a1a; }
+
+/* Role Badge */
+.role-badge {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.role-badge.admin {
+  background-color: #0095f6; /* Instagram Blue */
+  color: #ffffff;
+}
+
+.role-badge.user {
+  background-color: #8e8e8e;
+  color: #ffffff;
+}
+
+/* Error & Retry */
+.error-container {
+  text-align: center;
+  color: #ed4956;
+  margin-bottom: 20px;
+}
+
+.retry-btn {
+  background-color: #0095f6;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.retry-btn:hover { opacity: 0.8; }

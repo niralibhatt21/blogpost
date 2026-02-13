@@ -1,0 +1,213 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Montserrat:wght@400;500&display=swap');
+
+.explore-container {
+    padding: 120px 40px 40px 40px;
+    min-height: 100vh;
+    font-family: 'Montserrat', sans-serif;
+    transition: all 0.3s ease;
+}
+
+.explore-light {
+    background-color: #fafafa;
+    color: #262626;
+}
+
+.explore-dark {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.explore-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+    flex-wrap: wrap;
+}
+
+.explore-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    border-radius: 8px;
+    padding: 8px 15px;
+    width: 300px;
+    transition: 0.3s;
+}
+
+.explore-light .search-box {
+    background: #efefef;
+    border: 1px solid #dbdbdb;
+}
+
+.explore-dark .search-box {
+    background: #262626;
+    border: 1px solid #363636;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    background: transparent;
+    margin-left: 10px;
+    width: 100%;
+    color: inherit;
+}
+
+.create-section {
+    margin-bottom: 30px;
+}
+
+.create-post-card {
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 40px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.explore-light .create-post-card {
+    background: #ffffff;
+    border: 1px solid #dbdbdb;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.explore-dark .create-post-card {
+    background: #121212;
+    border: 1px solid #262626;
+}
+
+.create-post-card input,
+.create-post-card textarea {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    outline: none;
+    background: transparent;
+    color: inherit;
+    box-sizing: border-box;
+}
+
+.explore-light .create-post-card input,
+.explore-light .create-post-card textarea {
+    border: 1px solid #dbdbdb;
+}
+
+.explore-dark .create-post-card input,
+.explore-dark .create-post-card textarea {
+    border: 1px solid #363636;
+}
+
+.btn-group {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+}
+
+.create-btn, .submit-btn {
+    background: #0095f6;
+    color: #fff;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.cancel-btn {
+    background: #efefef;
+    color: #262626;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.explore-dark .cancel-btn {
+    background: #363636;
+    color: #ffffff;
+}
+
+.post-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 25px;
+}
+
+.post-card {
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: 0.3s;
+}
+
+.explore-light .post-card {
+    background: #ffffff;
+    border: 1px solid #dbdbdb;
+}
+
+.explore-dark .post-card {
+    background: #000000;
+    border: 1px solid #262626;
+}
+
+.post-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.post-content {
+    padding: 15px;
+    flex-grow: 1;
+}
+
+.post-content h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.1rem;
+}
+
+.post-content p {
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.card-actions {
+    display: flex;
+    gap: 8px;
+    padding: 15px;
+}
+
+.edit-btn, .delete-btn {
+    flex: 1;
+    padding: 8px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+.edit-btn {
+    background: #0095f6;
+    color: #fff;
+}
+
+.delete-btn {
+    background: #ed4956;
+    color: #fff;
+}
+
+.error-text {
+    color: #ed4956;
+    font-size: 0.85rem;
+    margin-top: -10px;
+    margin-bottom: 10px;
+}
